@@ -8,7 +8,7 @@ composeBom = "2026.09.00"
 owasp-dependencycheck = "12.2.2"
 ktor = "3.6.1"
 documentfile = "1.1.0"
-zxing = "3.5.4"
+zxing = "3.6.0"
 cyclonedx = "3.2.4"
 
 [libraries]
